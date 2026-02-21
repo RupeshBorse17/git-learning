@@ -1,2 +1,0 @@
-username = rb17
-password = 17192014
